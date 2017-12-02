@@ -4,6 +4,8 @@ I love learning and this was my first time compiling code - I still feel donatio
 
 2% i feel is alot due to how many people use teh actual software (No dont take this away from them - but HIGH elec, HIGH pc prices in some countries 2% is alot of profit for some)
 
+Feel free to drop me a donation if you so to wish: I am slowly working my way to understanding and possibly creating my own standalone miner :)
+
 Original Creators:
 fireice-uk's and psychocrypt's
 
